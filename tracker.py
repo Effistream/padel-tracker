@@ -48,7 +48,7 @@ SMICHOV_RESERVATION_URL = "https://player.padelos.co/company/217/bookings?locale
 # co klub nabízí (nejdřívější start 6:00, nejpozdější konec 24:00)
 SMICHOV_HOURS = (6, 24)
 
-WEBAPP_URL = "https://effistream.github.io/padel-tracker/"
+WEBAPP_URL = "https://effistream-team.github.io/padel-tracker/"
 FILTER_KEYBOARD = {
     "keyboard": [[{"text": "⚙️ Filtry", "web_app": {"url": WEBAPP_URL}}]],
     "resize_keyboard": True,
